@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "desk-browser": {
+      "type": "local",
+      "command": ["powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-File", "C:/DeskBrowser/desk-mcp.ps1"],
+      "enabled": true,
+      "timeout": 15000
+    }
+  }
+}

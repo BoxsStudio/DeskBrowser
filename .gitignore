@@ -1,0 +1,7 @@
+*.pdb
+*.exe
+*.dll
+*.zip
+.env*
+DeskBrowserProfile/
+opencode.json
